@@ -1,14 +1,13 @@
-NOTATION
-Notation
-Notation is a common language used to communicate mathematical ideas. Think of notation as a universal language used by academic and industry professionals to convey mathematical ideas. In the next videos, you might see things that seem confusing. Use the quizzes to assist with your understanding of the concepts.
+# Notation
+Notation is a common language used to communicate mathematical ideas. Think of notation as a universal language used by academic and industry professionals to convey mathematical ideas. 
 
 You likely already know some notation. Plus, minus, multiply, division, and equal signs all have mathematical symbols that you are likely familiar with. Each of these symbols replaces an idea for how numbers interact with one another. In the coming concepts, you will be introduced to some additional ideas related to notation. 
 
-We might have the random variable X, which is a holder for the possible values of the amount of time someone spends on our site. Or the random variable Y, which is a holder for the possible values of whether or not an individual purchases a product.
+We might have the random variable X, **which is a holder for the possible values** of the amount of time someone spends on our site. 
 
 X is 'a holder' of the values that could possibly occur for the amount of time spent on our website. Any number from 0 to infinity really.
 
-Capital vs. Lower Case Letters
+## Capital vs. Lower Case Letters
 Random variables are represented by capital letters. Once we observe an outcome of these random variables, we notate it as a lower case of the same letter.
 
 Example 1
@@ -20,7 +19,9 @@ X is the amount of time an individual spends on the website.
 
 X = TIME (Uppercase) (Notatio for random variables)
 
-x(lowercase)1 = 10, x2 = 20, x3 = 12, x4 = 45, x5 =  8
+
+x<sub>1</sub> = 10, x<sub>2</sub> = 20, x<sub>3</sub> = 12, x<sub>4</sub> = 45, x<sub>5</sub> =  8
+
 
 n = number for rows in the dataset
 
