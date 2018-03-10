@@ -1,4 +1,3 @@
-
 Measures of Spread are used to provide us an idea of how spread out our data are from one another. 
 
 Common measures of spread include:
@@ -104,6 +103,11 @@ Range = 10 - 1 = **9**
 The IQR is calculated as **Q<sub>3</sub>** - **Q<sub>1</sub>**.
 
 IQR = 8 - 2 = **6**
+
+### Standard Deviation and Variance
+Most times you don't want to always have to calculate the 5 Number Summary. The most common way to measure the spread from a single value is with the **Standard Deviation** or **Variance**. 
+
+The **standard deviation** is one of the most common measures for talking about the spread of data. It is defined as **the average distance of each observation from the mean**. The standard deviation on average, tells us how much each point varies from the mean of the points.
 
 
 
