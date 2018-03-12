@@ -119,3 +119,15 @@ FROM orders
 WHERE gloss_amt_usd >= 1000
 LIMIT 5
 ```
+
+The WHERE statement can also be used with non-numerical data. We can use the `=` and `!=` operators here. You also need to be sure to use single quotes (just be careful if you have quotes in the original text) with the text data.
+
+Commonly when we are using WHERE with non-numeric data fields, we use the LIKE, NOT, or IN operators. 
+
+Filter the accounts table to include the company name, website, and the primary point of contact (primary_poc) for Exxon Mobil in the accounts table.
+
+```
+SELECT name, website, primary_poc
+FROM accounts
+WHERE name = 'Exxon Mobil'
+```
