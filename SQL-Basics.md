@@ -80,9 +80,42 @@ We can also ORDER BY more than one column at a time. The statement sorts accordi
 Write a query that returns the top 5 rows from orders ordered according to newest to oldest, but with the largest total_amt_usd for each date listed first for each date. 
 
 ```
-SELECT total_amt_usd, occurred_at
+SELECT *
 FROM orders
-ORDER BY occurred_at
-DESC, total_amt_usd DESC
+ORDER BY occurred_at DESC, total_amt_usd DESC
 LIMIT 5;
+```
+
+### WHERE
+Using the WHERE statement, we can subset out tables based on conditions that must be met. The WHERE clause goes after FROM but before ORDER BY and LIMIT.
+
+Common symbols used within WHERE statements include:
+
+* > (greater than)
+
+* < (less than)
+
+* >= (greater than or equal to)
+
+* <= (less than or equal to)
+
+* = (equal to)
+
+* != (not equal to)
+
+```
+SELECT *
+FROM orders
+WHERE account_id = 4251
+ORDER BY occurred_at
+LIMIT 5
+```
+
+Pull the first 5 rows and all columns from the orders table that have a dollar amount of gloss_amt_usd greater than or equal to 1000.
+
+```
+SELECT *
+FROM orders
+WHERE gloss_amt_usd >= 1000
+LIMIT 5
 ```
