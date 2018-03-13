@@ -1,13 +1,11 @@
-I think it is an important distinction to say that SQL (Structured Query Language) is a language. Hence, the last word of SQL being language. 
+# SQL (Structured Query Language)
 
-### Entity Relationship Diagrams
-An entity relationship diagram (ERD) is a common way to view data in a database. Below is the ERD for the database we will use from Parch & Posey. These diagrams help you visualize the data you are analyzing including:
+## Entity Relationship Diagrams
+An entity relationship diagram (ERD) is a common way to view data in a database. Below is the ERD for the database we will use from Parch & Posey. The data analyzed includes:
 
 * The names of the tables.
 * The columns in each table.
 * The way the tables work together.
-* You can think of each of the boxes below as a spreadsheet.
-
 
 ### What to Notice
 In the Parch & Posey database there are five tables (essentially 5 spreadsheets):
@@ -38,7 +36,7 @@ The key to SQL is understanding **statements**. A few statements include:
 * DROP TABLE is a statement that removes a table in a database.
 * SELECT allows you to read data and display it. This is called a query.
 
-### Every SQL Query
+## Every SQL Query
 Every query will have at least a **SELECT** and **FROM** statement. The SELECT statement is where you put the columns for which you would like to show the data. The FROM statement is where you put the tables from which you would like to pull data.
 
 You can SELECT everything from a table using `*` or SELECT specific tables using comma separated values such as 
@@ -91,6 +89,7 @@ Using the WHERE statement, we can subset out tables based on conditions that mus
 
 Common symbols used within WHERE statements include:
 
+```
 * > (greater than)
 
 * < (less than)
@@ -102,6 +101,7 @@ Common symbols used within WHERE statements include:
 * = (equal to)
 
 * != (not equal to)
+```
 
 ```
 SELECT *
@@ -111,6 +111,7 @@ ORDER BY occurred_at
 LIMIT 5
 ```
 
+### Example:
 Pull the first 5 rows and all columns from the orders table that have a dollar amount of gloss_amt_usd greater than or equal to 1000.
 
 ```
@@ -136,11 +137,12 @@ WHERE name = 'Exxon Mobil'
 Creating a new column that is a combination of existing columns is known as a **derived column**.
 
 Common operators include:
-
+```
 1. * (Multiplication)
 2. + (Addition)
 3. - (Subtraction)
 4. / (Division)
+```
 
 ### Order of Operations
 The same order of operations apply when using arithmetic operators in SQL.
