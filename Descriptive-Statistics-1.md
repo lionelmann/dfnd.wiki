@@ -42,7 +42,9 @@ In looking at categorical variables, we found Gender, Marital Status, Zip Code a
 
 Alternatively, the Letter Grade or Survey Ratings **have a rank ordering** associated with it, as ordinal data. If you receive an A, this is higher than an A-. An A- is ranked higher than a B+, and so on... Ordinal variables frequently occur on rating scales from very poor to very good.
 
-# Analyzing Quantitative Data
+# Four Aspects for Quantitative Data
+
+## Analyzing Quantitative Data
 
 There are **four main aspects to analyzing Quantitative data**.
 
@@ -51,7 +53,7 @@ There are **four main aspects to analyzing Quantitative data**.
 3. The Shape of the data.
 4. Outliers
 
-### ## Analyzing Categorical Data
+### Analyzing Categorical Data
 Analyzing categorical data has fewer parts to consider. Categorical data is analyzed usually be looking at the counts or proportion of individuals that fall into each group. For example, if we were looking at the breeds of the dogs, we would care about how many dogs are of each breed, or what proportion of dogs are of each breed type.
 
 ## Measures of Center
