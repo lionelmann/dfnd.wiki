@@ -131,3 +131,56 @@ SELECT name, website, primary_poc
 FROM accounts
 WHERE name = 'Exxon Mobil'
 ```
+
+## Derived Columns
+Creating a new column that is a combination of existing columns is known as a **derived column**.
+
+Common operators include:
+
+1. * (Multiplication)
+2. + (Addition)
+3. - (Subtraction)
+4. / (Division)
+
+### Order of Operations
+The same order of operations apply when using arithmetic operators in SQL.
+
+The following two statements have very different end results:
+
+```
+Standard_qty / standard_qty + gloss_qty + poster_qty
+standard_qty / (standard_qty + gloss_qty + poster_qty)
+```
+
+Q:1 Create a column that divides the standard_amt_usd by the standard_qty to find the unit price for standard paper for each order. Limit the results to the first 10 orders, and include the id and account_id fields. 
+
+```
+SELECT id, account_id, standard_amt_usd/standard_qty AS unit_price
+FROM orders
+LIMIT 10;
+```
+
+Q:2 Write a query that finds the percentage of revenue that comes from poster paper for each order. You will need to use only the columns that end with _usd.
+
+```
+SELECT id, account_id, 
+       poster_amt_usd/(standard_amt_usd + gloss_amt_usd + poster_amt_usd) AS post_per
+FROM orders;
+```
+
+## Logical Operators
+
+### LIKE
+This allows you to perform operations similar to using WHERE and =, but for cases when you might not know exactly what you are looking for.
+
+### IN
+This allows you to perform operations similar to using WHERE and =, but for more than one condition.
+
+### NOT
+This is used with IN and LIKE to select all of the rows NOT LIKE or NOT IN a certain condition.
+
+### AND & BETWEEN
+These allow you to combine operations where all combined conditions must be true.
+
+### OR
+This allows you to combine operations where at least one of the combined conditions must be true.
