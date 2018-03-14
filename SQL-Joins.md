@@ -93,3 +93,22 @@ JOIN orders
 ON orders.account_id = accounts.id;
 ```
 
+If we wanted to join all three of these tables, we could use the same logic. The code below pulls all of the data from all of the joined tables.
+
+```
+SELECT *
+FROM web_events
+JOIN accounts
+ON web_events.account_id = accounts.id
+JOIN orders
+ON accounts.id = orders.account_id
+```
+
+**JOIN** holds a table, and **ON** is a link for our PK to equal the FK.
+
+To pull specific columns, the SELECT statement will need to specify the table that you are wishing to pull the column from, as well as the column name. We could pull only three columns in the above by changing the select statement to the below, but maintaining the rest of the JOIN information:
+
+```
+SELECT web_events.channel, accounts.name, orders.total
+```
+
