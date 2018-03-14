@@ -20,6 +20,32 @@ You can think of each of these tables as an individual spreadsheet. Then the col
 
 The "crow's foot" that connects the tables together shows us how the columns in one table relate to the columns in another table.
 
+You will notice some of the columns in the tables have **PK** or **FK** next to the column name, while other columns don't have a label at all.
+
+If you look a little closer, you might notice that the PK is associated with the first column in every table. The PK here stands for **primary key**. A **primary key exists in every table, and it is a column that has a unique value for every row.**
+
+## Keys
+### Primary Key (PK)
+A primary key is a unique column in a particular table. This is the first column in each of our tables. Here, those columns are all called id, but that doesn't necessarily have to be the name. It is common that the primary key is the first column in our tables in most databases.
+
+### Foreign Key (FK)
+A foreign key is when we see a primary key in another table. We can see these in the previous ERD the foreign keys are provided as:
+
+* region_id
+* account_id
+* sales_rep_id
+
+Each of these is linked to the primary key of another table. 
+
+## Primary - Foreign Key Link
+
+In the above image you can see that:
+
+1. The region_id is the foreign key.
+2. The region_id is linked to id - this is the primary-foreign key link that connects these two tables.
+3. The crow's foot shows that the FK can actually appear in many rows in the sales_reps table.
+4. While the single line is telling us that the PK shows that id appears only once per row in this table.
+
 ## Why Do Data Analysts Use SQL?
 There are some major advantages to using traditional relational databases, which we interact with using SQL. The five most apparent are:
 
