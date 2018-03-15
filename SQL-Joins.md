@@ -8,7 +8,7 @@ There are essentially three ideas that are aimed at database normalization:
 3. Can I access and manipulate data quickly and efficiently?
 
 ## JOINS
-JOINs are useful for allowing us to pull data from multiple tables.
+JOINs are useful for allowing us to pull data from multiple tables. 
 
 ### Parts of a JOIN
 In order to write a **JOIN**, we need a **SELECT** and **FROM** clause just like any other query. You will notice, we have introduced two new parts to our regular queries: **JOIN** and **ON**. 
@@ -16,7 +16,7 @@ In order to write a **JOIN**, we need a **SELECT** and **FROM** clause just like
 * **JOIN** introduces the second table from which you would like to pull data 
 * **ON** tells you _how_ you would like to merge the tables in the FROM and JOIN statements together.
 
-Joins are like a second FROM clause. It identifies the table where the data that we want to join lives. Finally, we need to specify the relationship between the two tables. This specifies a logical statement to combine the table in from the join table
+Joins are like a second FROM clause. It identifies the table where the data that we want to join lives. Finally, we need to specify the relationship between the two tables. This specifies a logical statement to combine the table in from the join table. These are referred to as **INNER JOINS**. Only returns rows that appear in both/multiple tables. To learn about rows that DO NOT appear in both tables we need to use **LEFT JOIN** and **RIGHT JOIN**
 
 ```
 SELECT orders.*
@@ -112,3 +112,17 @@ To pull specific columns, the SELECT statement will need to specify the table th
 SELECT web_events.channel, accounts.name, orders.total
 ```
 
+## LEFT JOINS and RIGHT JOINS
+If we want to include data that is not included in both tables, but only one of the tables that we are using in our JOIN statement, there are 3 types of JOINS we might use:
+
+1. LEFT JOIN (This is usually used most often)
+2. RIGHT JOIN
+3. FULL OUTER JOIN
+
+When we right our JOIN statements, the table listed in the FROM clause is the left table, while the table in the JOIN in considered the right table.
+
+```
+SELECT
+FROM left table
+LEFT JOIN right table
+```
