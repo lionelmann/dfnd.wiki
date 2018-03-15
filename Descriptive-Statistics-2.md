@@ -109,7 +109,78 @@ Most times you don't want to always have to calculate the 5 Number Summary. The 
 
 The **standard deviation** is one of the most common measures for talking about the spread of data. It is defined as **the average distance of each observation from the mean**. The standard deviation on average, tells us how much each point varies from the mean of the points.
 
+### The Math
+Imagine we have a dataset with 4 values:
 
+```
+10,14,10,6
+```
 
+The first thing we need to do to calculate the standard deviation is to find the **MEAN**. In notation, we have this as `x bar`. For the above values, the sum is `40` and we have `4` values so the mean is `40/4 = 10`.
 
+Then we want to look at the distance of each observation from this MEAN of `10`
 
+```
+10 - 10 = 0
+14 - 10 = 4
+10 - 10 = 0
+6 - 10 = -4
+```
+
+Two of these observations are exactly equal to the MEAN `10 - 10 = 0`. So the distance is 0. One is 4 larger than the MEAN and one is 4 smaller than the MEAN. In notation, each of these is `xi - xbar`. Each value needs to be **positive**, the way we do this is by **squaring** them all.
+
+```
+(10 - 10)|2 = 0|2 = 0
+(14 - 10)|2 = 4|2 = 16
+(10 - 10)|2 = 0|2 = 0
+(6 - 10) = -4|2 = 16
+```
+
+Now, we can average these to find the average squared distance of each observation from the MEAN. This is called the **VARIANCE**. Finding the MEAN is the same as we did before, adding the values and dividing by the number of values. In this case:
+
+```
+0 + 16 + 0 + 16 = 32/4 = 8 (Variance)
+```
+
+However, this is the average of **SQUARED** values.  Which we only did to get positive values in the first place. **Standard deviation is the square root of the variance.** In this case, the square root of the variance, which is `8` is `2.83`. So, `2.83` is on average, how far each dataset is from the MEAN which is the definition of the **standard deviation**.
+
+Example
+```
+For the following set of data provide the value of the variance. 
+(Round your answer to two decimal places at the end of your calculation. 
+Do not round values before the final answer)
+
+1, 5, 10, 3, 8, 12, 4
+
+First let's order them
+
+1, 3, 4, 5, 8, 10, 12
+
+Then add them and divide by number of values
+
+1 + 3 + 4 + 5 + 8 + 10 + 12 = 43/7 = 6.14
+
+To find the variance subtract 6.14 from the values and if negative square them all
+
+1 - 6.14 = -5.14|2 = 26.4196
+3 - 6.14 = -3.14|2 = 9.8596
+4 - 6.14 = -2.14|2 = 4.5796
+5 - 6.14 = -1.14|2 = 1.2996
+8 - 6.14 = 1.86|2  = 3.4596
+10 - 6.14 = 3.86|2 = 14.8996
+12 - 6.14 = 5.86|2 = 34.3396
+
+Total after adding = 94.8572
+
+Variance = 94.8572/7 = 13.55
+
+Standard Deviation = square root of 13.55 = 3.68
+```
+
+The Standard Deviation is used all the time to get a single number to compare the spread of two datasets. It's nice to talk about how spread out our data is without having to report an entire table of numbers (5 Number Summary). 
+
+## Important Points
+1. The variance is used to compare the spread of two different groups. A set of data with higher variance is more spread out than a dataset with lower variance. Be careful though, there might just be an outlier (or outliers) that is increasing the variance when most of the data are actually very close.
+2. When comparing the spread between two datasets, the units of each must be the same.
+3. When data are related to money or the economy, higher variance (or standard deviation) is associated with higher risk.
+4. The standard deviation is used more often in practice than the variance because it shares the units of the original dataset.
