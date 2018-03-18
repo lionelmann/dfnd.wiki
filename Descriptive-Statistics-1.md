@@ -58,10 +58,10 @@ There are three measures of center:
 2. Median (Centre)
 3. Mode (Frequency)
 
-## The Mean
+### The Mean
 The mean is often called the **average** or the **expected value** in mathematics. We calculate the mean by adding all of our values together and dividing by the number of values in our dataset.
 
-## The Median
+### The Median
 The median splits our data so that 50% of our values are lower and 50% are higher.
 
 ### Median for Odd Values
@@ -70,28 +70,37 @@ If we have an odd number of observations, the median is simply the number in the
 ### Median for Even Values
 If we have an even number of observations, the median is the average of the two values in the middle. For example, if we have 8 observations, we average the fourth and fifth values together when our numbers are ordered from smallest to largest.
 
-In order to compute the median we **MUST** sort our values first.
+In order to compute the median, we **MUST** sort our values first.
 
 Whether we use the mean or median to describe a dataset is largely dependent on the shape of our dataset and if there are any outliers. 
 
-## The Mode
+### The Mode
 The mode is the most frequently observed value in our dataset.
 
-There might be multiple modes for a particular dataset, or no mode at all.
+There might be multiple modes for a particular dataset or no mode at all.
 
 ### No Mode
 If all observations in our dataset are observed with the same frequency, there is no mode. If we have the dataset:
 
+```
 1, 1, 2, 2, 3, 3, 4, 4
+```
 
-There is no mode, because all observations occur the same number of times.
+There is no mode because all observations occur the same number of times.
 
 ### Many Modes
 If two (or more) numbers share the maximum value, then there is more than one mode. If we have the dataset:
 
+```
 1, 2, 3, 3, 3, 4, 5, 6, 6, 6, 7, 8, 9
 
-There are two modes 3 and 6, because these values share the maximum frequencies at 3 times, while all other values only appear once.
+```
+
+There are two modes `3` and `6`, because these values share the maximum frequencies at 3 times, while all other values only appear once.
+
+
+***
+
 
 # Notation
 Notation is a common language used to communicate mathematical ideas. Think of notation as a universal language used by academic and industry professionals to convey mathematical ideas. 
