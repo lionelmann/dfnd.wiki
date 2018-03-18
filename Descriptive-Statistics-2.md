@@ -1,6 +1,9 @@
-Measures of Spread are used to provide us an idea of how spread out our data are from one another. 
+After **measures of center**, the second aspect of analyzing quantitiave variables is **measures of spread**.
 
-Common measures of spread include:
+# Measures of Spread 
+Measures of spread are used to provide us an idea of how spread out our data are from one another. How far our points are from one another.
+
+**Four common measures of spread include:**
 
 1. Range
 2. Interquartile Range (IQR)
@@ -9,17 +12,22 @@ Common measures of spread include:
 
 It is easiest to understand the spread of our data visually. The most common visual for quantitative data is called a Histogram.
 
-In order to understand how Histograms are constructed, let's consider the following dataset. First, we need to bin our data. The number of values in each bin, determine the hit of each Histogram bar. For example: 
+In order to understand how Histograms are constructed, let's consider the following dataset. 
+
+```
+1,2,2,4  5,7,8  9,12  15
+```
+
+First, we need to bin our data. The number of values in each bin, determine the hit of each Histogram bar. 
 
 Image here
 
 Note: In most cases, the software will choose our bins for us.
 
-## The most common ways to measure the spread of our data
 
+## Calculating the 5 Number Summary
 The most common way to measure the spread of our data is by looking at the **5 Number Summary** which gives values for calculating the **range** and **interquartile range**.
 
-### Calculating the 5 Number Summary
 The five number summary consists of 5 values:
 
 1. Minimum: The smallest number in the dataset.
@@ -38,13 +46,15 @@ The interquartile range is calculated as the difference between Q<sub>3</sub> an
 
 Consider we have the following dataset: 
 
+```
 5,8,3,2,1,3,10
-
+```
 
 The first thing we need to do to calculate our 5 Number Summary is to order our values.
 
+```
 1,2,3,3,5,8,10
-
+```
 
 Once ordered, the **MINIMUM** and **MAXIMUM** values are easy to identify. In this case:
 
