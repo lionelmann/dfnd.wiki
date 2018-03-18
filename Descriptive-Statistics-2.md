@@ -1,7 +1,7 @@
 After **measures of center**, the second aspect of analyzing quantitative variables is **measures of spread**.
 
 # Measures of Spread 
-Measures of spread are used to provide us an idea of how spread out our data are from one another. How far our points are from one another.
+Measures of spread are used to give us an idea of how spread out our data is from one another. How far our points are from one another.
 
 **Four common measures of spread include:**
 
@@ -22,16 +22,16 @@ First, we need to bin our data. The number of values in each bin, determine the 
 
 Image here
 
-Note: In most cases, the software will choose our bins for us.
+_Note: In most cases, the software will choose our bins for us._
 
 
 ***
 
 
 ## Calculating the 5 Number Summary
-The most common way to measure the spread of our data is by looking at the **5 Number Summary** which gives values for calculating the **range** and **interquartile range**.
+The most common way to **measure the spread** of our data is by looking at the **5 Number Summary** which gives values for calculating the **range** and **interquartile range**.
 
-The five number summary consists of 5 values:
+The 5 number summary consists of 5 values:
 
 1. Minimum: The smallest number in the dataset.
 2. Q<sub>1</sub>: The value such that 25% of the data fall below.
@@ -40,7 +40,7 @@ The five number summary consists of 5 values:
 5. Maximum: The largest value in the dataset.
 
 ### Range
-The range is then calculated as the difference between the maximum and the minimum.
+The range is calculated as the difference between the maximum and the minimum.
 
 ### IQR
 The interquartile range is calculated as the difference between Q<sub>3</sub> and Q<sub>1</sub>.
@@ -49,7 +49,7 @@ The interquartile range is calculated as the difference between Q<sub>3</sub> an
 
 ### Example: Odd set of data values
 
-Consider we have the following dataset: 
+Consider the following dataset: 
 
 ```
 5,8,3,2,1,3,10
@@ -61,21 +61,17 @@ The first thing we need to do to calculate our 5 Number Summary is to order our 
 1,2,3,3,5,8,10
 ```
 
-Once ordered, the **MINIMUM** and **MAXIMUM** values are easy to identify. In this case:
-
-
-**1**,2,3,3,5,8,**10**
-
+Once ordered, the **MINIMUM** and **MAXIMUM** values are easy to identify. In this case `1` and `10`
 
 The **MEDIAN** or **Q<sub>2</sub>** is the middle value in our dataset. In this case:
 
 1,2,3,**3**,5,8,10
 
-The remaining values to complete the 5 Number Summary are **Q<sub>1</sub>** and **Q<sub>3</sub>**. These values can be thought of as the medians of data on either side of **Q<sub>2</sub>**
+The remaining values to complete the 5 Number Summary are **Q<sub>1</sub>** and **Q<sub>3</sub>**. These values can be thought of as the **medians** of data on either side of **Q<sub>2</sub>**
 
 1,**2**,3,3,5,**8**,10
 
-NOTE: **Q<sub>2</sub>** was not in either set of data points to calculate **Q<sub>1</sub>** or **Q<sub>3</sub>**.
+_NOTE: Q<sub>2</sub> was not in either set of data points to calculate Q<sub>1</sub> or Q<sub>3</sub>._
 
 Our 5 Number Summary is thus:
 
@@ -87,21 +83,25 @@ Our 5 Number Summary is thus:
 
 ### Example: Even set of data values
 
+```
 5,8,3,2,1,3,10,105
+```
 
 Again, we first need to order the values
 
+```
 1,2,3,3,5,8,10,105
+```
 
-The min and max are 1 and 105,
+The MIN and MAX are `1` and `105`.
 
-To calculate the Median or **Q<sub>2</sub>** we need to calculate the **MEAN** of 3,5.
+To calculate the MEDIAN or **Q<sub>2</sub>** we need to calculate the **MEAN** of `3` and `5`.
 
 **Q<sub>2</sub>** = (3+5)/2 = 4
 
 To calculate **Q<sub>1</sub>** and **Q<sub>3</sub>** we divide our dataset between the two value we used to find our median. 
 
-For this dataset, the value of **Q<sub>1</sub>** will be
+For this dataset, the value of **Q<sub>1</sub>** will be:
 
 **Q<sub>1</sub>** = (2+3)/2 = 2.5
 
@@ -113,11 +113,15 @@ Once we've calculated the values of the 5 Number Summary, finding the **Range** 
 
 The range is calculated as the **MAXIMUM** - **MINIMUM**.
 
-Range = 10 - 1 = **9**
+```
+Range = 10 - 1 = 9
+```
 
 The IQR is calculated as **Q<sub>3</sub>** - **Q<sub>1</sub>**.
 
-IQR = 8 - 2 = **6**
+```
+IQR = 8 - 2 = 6
+```
 
 ### Standard Deviation and Variance
 Most times you don't want to always have to calculate the 5 Number Summary. The most common way to measure the spread from a single value is with the **Standard Deviation** or **Variance**. 
@@ -142,7 +146,7 @@ Then we want to look at the distance of each observation from this MEAN of `10`
 6 - 10 = -4
 ```
 
-Two of these observations are exactly equal to the MEAN `10 - 10 = 0`. So the distance is 0. One is 4 larger than the MEAN and one is 4 smaller than the MEAN. In notation, each of these is `xi - xbar`. Each value needs to be **positive**, the way we do this is by **squaring** them all.
+Two of these observations are exactly equal to the MEAN `10 - 10 = 0`. So the distance is `0`. One is `4` larger than the MEAN and one is `4` smaller than the MEAN. In notation, each of these is `xi - xbar`. Each value needs to be **positive**, the way we do this is by **squaring** them all.
 
 ```
 (10 - 10)|2 = 0|2 = 0
@@ -221,11 +225,11 @@ Now that we know how to build a Histogram, we can use this to determine the **sh
 ### Shape
 From a histogram, we can quickly identify the shape of our data, which helps influence all of the measures we learned in the previous concepts. We learned that the distribution of our data is frequently associated with one of the **three shapes**:
 
-1. Right-skewed (Mean **greater** than Median). The Histogram with shorter bins on the right and taller bins on the left.
+1.** Right-skewed** (Mean **greater** than Median). The Histogram with shorter bins on the right and taller bins on the left.
 
-2. Left-skewed (Mean **less** than Median). The Histogram with shorter bins on the left and taller bins on the right.
+2. **Left-skewed** (Mean **less** than Median). The Histogram with shorter bins on the left and taller bins on the right.
 
-3. Symmetric (frequently normally distributed) (Mean **equals** Median, which also equals the Mode). If the right side mirrors the left side it is called Symmetric. One of the most common Symmetric distributions is called a **Normal Distribution or Bell Curve**
+3. **Symmetric** (frequently normally distributed) (Mean **equals** Median, which also equals the Mode). If the right side mirrors the left side it is called Symmetric. One of the most common Symmetric distributions is called a **Normal Distribution or Bell Curve**
 
 The **mode of a distribution** is essentially the **tallest bar in a histogram**. There may be multiple modes depending on the number of peaks in our histogram.
 
@@ -249,7 +253,6 @@ When outliers are present we should consider the following points.
 
 5. Be careful in reporting. Know how to ask the right questions.
 
-
 ***
 
 # Descriptive vs. Inferential Statistics
@@ -268,9 +271,3 @@ We looked at specific examples that allowed us to identify the
 * **Parameter** - numeric summary of a population
 * **Sample** - a subset of the population
 * **Statistic** - numeric summary of a sample
-
-
-
-
-
-
