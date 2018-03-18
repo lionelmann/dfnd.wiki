@@ -1,4 +1,4 @@
-After **measures of center**, the second aspect of analyzing quantitiave variables is **measures of spread**.
+After **measures of center**, the second aspect of analyzing quantitative variables is **measures of spread**.
 
 # Measures of Spread 
 Measures of spread are used to provide us an idea of how spread out our data are from one another. How far our points are from one another.
@@ -25,6 +25,9 @@ Image here
 Note: In most cases, the software will choose our bins for us.
 
 
+***
+
+
 ## Calculating the 5 Number Summary
 The most common way to measure the spread of our data is by looking at the **5 Number Summary** which gives values for calculating the **range** and **interquartile range**.
 
@@ -36,13 +39,15 @@ The five number summary consists of 5 values:
 4. Q<sub>3</sub>: The value such that 75% of the data fall below.
 5. Maximum: The largest value in the dataset.
 
-**Range**
+### Range
 The range is then calculated as the difference between the maximum and the minimum.
 
-**IQR**
+### IQR
 The interquartile range is calculated as the difference between Q<sub>3</sub> and Q<sub>1</sub>.
 
-**Example: Finding the 5 Number Summary**
+## Finding the 5 Number Summary
+
+### Example: Odd set of data values
 
 Consider we have the following dataset: 
 
@@ -154,24 +159,30 @@ Now, we can average these to find the average squared distance of each observati
 
 However, this is the average of **SQUARED** values.  Which we only did to get positive values in the first place. **Standard deviation is the square root of the variance.** In this case, the square root of the variance, which is `8` is `2.83`. So, `2.83` is on average, how far each dataset is from the MEAN which is the definition of the **standard deviation**.
 
-Example
-```
+### Example
 For the following set of data provide the value of the variance. 
 (Round your answer to two decimal places at the end of your calculation. 
 Do not round values before the final answer)
 
+```
 1, 5, 10, 3, 8, 12, 4
+```
 
-First let's order them
+First, let's order them
 
+```
 1, 3, 4, 5, 8, 10, 12
+```
 
 Then add them and divide by number of values
 
+```
 1 + 3 + 4 + 5 + 8 + 10 + 12 = 43/7 = 6.14
+```
 
 To find the variance subtract 6.14 from the values and if negative square them all
 
+```
 1 - 6.14 = -5.14|2 = 26.4196
 3 - 6.14 = -3.14|2 = 9.8596
 4 - 6.14 = -2.14|2 = 4.5796
@@ -200,3 +211,44 @@ The standard deviation is the square root of the variance. In practice, you usua
 3. When data are related to money or the economy, higher variance (or standard deviation) is associated with higher risk.
 
 4. The standard deviation is used more often in practice than the variance because it shares the units of the original dataset.
+
+
+***
+
+# The Spread of our data
+Now that we know how to build a Histogram, we can use this to determine the **shape** of our data.
+
+### Shape
+From a histogram, we can quickly identify the shape of our data, which helps influence all of the measures we learned in the previous concepts. We learned that the distribution of our data is frequently associated with one of the **three shapes**:
+
+1. Right-skewed (Mean **greater** than Median). The Histogram with shorter bins on the right and taller bins on the left.
+
+2. Left-skewed (Mean **less** than Median). The Histogram with shorter bins on the left and taller bins on the right.
+
+3. Symmetric (frequently normally distributed) (Mean **equals** Median, which also equals the Mode). If the right side mirrors the left side it is called Symmetric. One of the most common Symmetric distributions is called a **Normal Distribution or Bell Curve**
+
+The **mode of a distribution** is essentially the **tallest bar in a histogram**. There may be multiple modes depending on the number of peaks in our histogram.
+
+***
+
+# Outliers
+Outliers are points that fall very far from the rest of our data points. This influences measures such as the mean and standard deviation much more than measures associated with the five number summary.
+
+There are a number of different methods for determining outliers, one unscientific method is simply to look at the histogram and see if any data points are really far from the rest of the data points.
+
+### Common Techniques for dealing with Outliers
+When outliers are present we should consider the following points.
+
+1. Noting they exist and the impact on summary statistics.
+
+2. If typo - remove or fix
+
+3. Understanding why they exist, and the impact on questions we are trying to answer about our data.
+
+4. Reporting the 5 number summary values is often a better indication than measures like the mean and standard deviation when we have outliers.
+
+5. Be careful in reporting. Know how to ask the right questions.
+
+
+
+
