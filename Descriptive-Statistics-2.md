@@ -65,11 +65,11 @@ Once ordered, the **MINIMUM** and **MAXIMUM** values are easy to identify. In th
 
 The **MEDIAN** or **Q<sub>2</sub>** is the middle value in our dataset. In this case:
 
-1,2,3,**3**,5,8,10
+1,2,3,`3`,5,8,10
 
 The remaining values to complete the 5 Number Summary are **Q<sub>1</sub>** and **Q<sub>3</sub>**. These values can be thought of as the **medians** of data on either side of **Q<sub>2</sub>**
 
-1,**2**,3,3,5,**8**,10
+1,`2`,3,3,5,`8`,10
 
 _NOTE: Q<sub>2</sub> was not in either set of data points to calculate Q<sub>1</sub> or Q<sub>3</sub>._
 
