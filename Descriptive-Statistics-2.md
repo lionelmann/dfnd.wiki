@@ -189,8 +189,14 @@ Standard Deviation = square root of 13.55 = 3.68
 
 The Standard Deviation is used all the time to get a single number to compare the spread of two datasets. It's nice to talk about how spread out our data is without having to report an entire table of numbers (5 Number Summary). 
 
+## Standard Deviation vs. Variance
+The standard deviation is the square root of the variance. In practice, you usually use the standard deviation rather than the variance. The reason for this is because the standard deviation shares the same units with our original data, while the variance has squared units.
+
 ## Important Points
 1. The variance is used to compare the spread of two different groups. A set of data with higher variance is more spread out than a dataset with lower variance. Be careful though, there might just be an outlier (or outliers) that is increasing the variance when most of the data are actually very close.
+
 2. When comparing the spread between two datasets, the units of each must be the same.
+
 3. When data are related to money or the economy, higher variance (or standard deviation) is associated with higher risk.
+
 4. The standard deviation is used more often in practice than the variance because it shares the units of the original dataset.
