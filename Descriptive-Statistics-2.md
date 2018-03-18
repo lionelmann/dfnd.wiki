@@ -225,7 +225,7 @@ Now that we know how to build a Histogram, we can use this to determine the **sh
 ### Shape
 From a histogram, we can quickly identify the shape of our data, which helps influence all of the measures we learned in the previous concepts. We learned that the distribution of our data is frequently associated with one of the **three shapes**:
 
-1.** Right-skewed** (Mean **greater** than Median). The Histogram with shorter bins on the right and taller bins on the left.
+1. **Right-skewed** (Mean **greater** than Median). The Histogram with shorter bins on the right and taller bins on the left.
 
 2. **Left-skewed** (Mean **less** than Median). The Histogram with shorter bins on the left and taller bins on the right.
 
