@@ -8,7 +8,7 @@ Quantitative data takes on **numeric values** that allows us to perform mathemat
 
 ### 2. Categorical
 
-Categorical are used to **label a group or set of items** (like dog breeds - Collies, Labs, Poodles, etc.).
+Categorical are used to **label a group or set of items** (like dog breeds - Collies, Labs, Poodles, etc.). When analyzing categorical variables, we commonly just look at the count or percent of a group that falls into each level of a category. For example, if we had two levels of a dog category: `lab` and `not lab`. We might say, 32% of the dogs were lab (percent), or we might say 32 of the 100 dogs I saw were labs (count).
 
 ## Categorical Subsets: Ordinal and Nominal
 We can divide Categorical datatypes into two subsets: Ordinal and Nominal
