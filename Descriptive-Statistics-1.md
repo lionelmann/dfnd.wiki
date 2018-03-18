@@ -4,7 +4,7 @@
 
 ### 1. Quantitative
 
-Quantitative data takes on **numeric values** that allow us to perform mathematical operations (like the number of dogs).
+Quantitative data takes on **numeric values** that allows us to perform mathematical operations (like the number of dogs).
 
 ### 2. Categorical
 
@@ -27,7 +27,7 @@ We can divide Quantitative datatypes into two subsets: Continuous and Discrete
 
 1. **Continuous** data can be split into smaller and smaller units, and still a smaller unit exists. An example of this is the age of the dog - we can measure the units of the age in years, months, days, hours, seconds, but there are still smaller units that could be associated with the age. Continous data can be broken down and have decimals. 
 
-2. **Discrete** data only takes on countable values, just one number and no decimals. The number of dogs we interact with is an example of a discrete data type. 
+2. **Discrete** data only takes on countable values, just one number, and no decimals. The number of dogs we interact with is an example of a discrete data type. 
 
 ## Quantitative Vs. Categorical
 Some of these can be a bit tricky - notice even though zip codes are a number, they aren’t really a quantitative variable. If we add two zip codes together, we do not obtain any useful information from this new value. Therefore, this is a categorical variable.
@@ -38,11 +38,11 @@ Gender, Letter Grade, Breakfast Type, Marital Status, and Zip Code can be though
 
 ***
 
-# Four Aspects for Quantitative Data
+# Four Aspects of Quantitative Data
 
 ## Analyzing Quantitative Data
 
-There are **four main aspects to analyzing Quantitative data**.
+There are **four main aspects of analyzing Quantitative data**.
 
 1. Measures of Center
 2. Measures of Spread
@@ -122,7 +122,7 @@ If 5 individuals visit our website, the first spends 10 minutes, the second spen
 
 x<sub>1</sub> = 10, x<sub>2</sub> = 20, x<sub>3</sub> = 12, x<sub>4</sub> = 45, x<sub>5</sub> =  8
 
-`n` = number for rows in the dataset
+`n` = number of rows in the dataset
 
 The `X` is associated with this idea of a random variable, while the observations of the random variable take on **lowercase** `x` values.
 
