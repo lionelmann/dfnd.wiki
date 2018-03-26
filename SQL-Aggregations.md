@@ -54,3 +54,36 @@ SELECT COUNT(accounts.id) AS "Account ID"
 FROM accounts;
 ```
 
+Notice that COUNT does not consider rows that have NULL values. Therefore, this can be useful for quickly identifying which rows have missing data.
+
+You can find the number of rows that have NULL.
+
+### Example
+
+```
+SELECT *
+FROM accounts
+WHERE primary_pos IS NULL
+```
+
+***
+
+
+### SUM
+Unlike **COUNT**, you can only use **SUM** on numeric columns. However, **SUM** will ignore NULL values. 
+
+_NOTE: you cannot use SUM(*) like you can with COUNT(*)
+NOTE: SUM will treat NULLs as 0_
+
+### Example
+
+```
+SELECT SUM(standard_qty) AS standard,
+       SUM(gloss_qty) AS gloss,
+       SUM(poster_qty) AS poster
+FROM orders
+```
+
+The result will be 1 row with 3 columns with the SUM of each specified column.
+
+
