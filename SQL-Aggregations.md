@@ -108,5 +108,22 @@ SELECT SUM(standard_amt_usd)/SUM(standard_qty) AS standard_price_per_unit
 FROM orders;
 ```
 
+***
+
+### MIN and MAX
+**MIN** and **MAX** are aggregators that again ignore NULL values. Functionally, MIN and MAX are similar to COUNT in that they can be used on non-numerical columns. Depending on the column type, MIN will return the lowest number, earliest date, or non-numerical value as early in the alphabet as possible. As you might suspect, MAX does the opposite—it returns the highest number, the latest date, or the non-numerical value closest alphabetically to "Z."
+
+```
+SELECT MIN(poster_qty),
+       MAX(poster_qty)
+FROM orders
+```
+
+***
+
+### AVG
+**AVG** returns the mean of the data - that is the sum of all of the values in the column divided by the number of values in a column. This aggregate function again ignores the NULL values in both the numerator and the denominator.
+
+
 
 
