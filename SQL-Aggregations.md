@@ -158,6 +158,41 @@ ON a.id = o.account_id
 GROUP BY a.name;
 ```
 
+You can **GROUP BY** multiple columns at once. It is often used to aggregate across a number of different segments. 
+
+The order of columns listed in the ORDER BY clause does make a difference. You are ordering the columns from left to right.
+
+### Example
+
+```
+SELECT account_id, channel, COUNT(id) AS events
+FROM web_events
+GROUP BY account_id, channel
+ORDER BY acount_id, events DESC
+```
+
+The results of the above example would order first by `account_id` and then by `events` within the `account_id`
+
+```
+Determine the number of times a particular channel was used in the 
+web_events table for each region. 
+Your final table should have three columns - the region name, the channel, 
+and the number of occurrences. 
+Order your table with the highest number of occurrences first.
+
+SELECT r.name, w.channel, COUNT(*) num_events
+FROM accounts a
+JOIN web_events w
+ON a.id = w.account_id
+JOIN sales_reps s
+ON s.id = a.sales_rep_id
+JOIN region r
+ON r.id = s.region_id
+GROUP BY r.name, w.channel
+ORDER BY num_events DESC;
+```
+
+
 
 
 
