@@ -192,7 +192,39 @@ GROUP BY r.name, w.channel
 ORDER BY num_events DESC;
 ```
 
+***
 
+### DISTINCT
+**DISTINCT **is always used in SELECT statements, and it provides the unique rows for all columns written in the SELECT statement. Therefore, you only use DISTINCT once in any particular SELECT statement.
 
+You can think of DISTINCT this way. If you want to group by some columns but you don't want to include any **aggregations**, you can use DISTINCT instead. 
+
+```
+SELECT DISTINCT column1, column2, column3
+FROM table1;
+```
+
+Example
+```
+Use DISTINCT to test if there are any accounts associated with more than one region.
+
+The below two queries have the same number of resulting rows (351), 
+so we know that every account is associated with only one region. 
+If each account was associated with more than one region, 
+the first query should have returned more rows than the second query.
+
+SELECT a.id as "account id", r.id as "region id", 
+a.name as "account name", r.name as "region name"
+FROM accounts a
+JOIN sales_reps s
+ON s.id = a.sales_rep_id
+JOIN region r
+ON r.id = s.region_id;
+
+and
+
+SELECT DISTINCT id, name
+FROM accounts;
+```
 
 
