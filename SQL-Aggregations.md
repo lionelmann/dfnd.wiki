@@ -290,6 +290,14 @@ HAVING COUNT(*) > 6 AND w.channel = 'facebook'
 ORDER BY num_channel;
 ```
 
+***
+
+## DATE
+The first function in working with dates is DATE_TRUNC.
+
+### DATE_TRUNC
+**DATE_TRUNC** allows you to truncate your date to a particular part of your date-time column. Common trunctions are `day`, `month`, and `year`.
+
 
 
 
