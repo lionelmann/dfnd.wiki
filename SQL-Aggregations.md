@@ -297,13 +297,49 @@ GROUPing BY a date column is not usually very useful in SQL, as these columns te
 
 Lucky for us, there are a number of built-in SQL functions that are aimed at helping us improve our experience in working with dates.
 
+Suppose we have these dates
 
+```
+2017-04-01 3:56:02
+2017-04-01 5:01:23
+2017-04-01 12:05:42
+2017-04-01 22:10:10
+```
 
-The first function in working with dates is DATE_TRUNC.
+In order to group by day, we will need to adjust all the times on `2017-04-01` to read:
+
+```
+2017-04-01 00:00:00
+```
+
+That way, when we group by date, we get every event that occurred for all hours, minutes and seconds of April 1st. They will all be grouped together.
+
+We can do this using the **DATE_TRUNC**.
 
 ### DATE_TRUNC
 **DATE_TRUNC** allows you to truncate your date to a particular part of your date-time column. Common trunctions are `day`, `month`, and `year`.
 
+Example:
 
+```
+SELECT DATE_TRUNC('day' occurred_at) AS day, SUM(standard_qty) AS standard_qty_sum
+FROM orders
+GROUP BY DATE_TRUNC('day' occurred_at)
+ORDER BY DATE_TRUNC('day' occurred_at)
+```
+
+NOTE: It's important to group by the same metric as in the **SELECT** statement to ensure your results are consistent. 
+
+### DATE_PART 
+DATE_PART can be useful for pulling a specific portion of a date.
+
+NOTE: You can reference the columns in your select statement in **GROUP BY** and **ORDER BY** clauses with numbers that follow the order they appear in the select statement.
+
+```
+SELECT standard_qty, COUNT(*)
+FROM orders
+GROUP BY 1
+ORDER BY 1
+```
 
 
