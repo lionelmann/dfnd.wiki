@@ -293,6 +293,12 @@ ORDER BY num_channel;
 ***
 
 ## DATE
+GROUPing BY a date column is not usually very useful in SQL, as these columns tend to have transaction data down to a second. Keeping date information at such a granular data is both a blessing and a curse, as it gives really precise information (a blessing), but it makes grouping information together directly difficult (a curse).
+
+Lucky for us, there are a number of built-in SQL functions that are aimed at helping us improve our experience in working with dates.
+
+
+
 The first function in working with dates is DATE_TRUNC.
 
 ### DATE_TRUNC
