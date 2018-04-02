@@ -322,7 +322,7 @@ We can do this using the **DATE_TRUNC**.
 Example:
 
 ```
-SELECT DATE_TRUNC('day' occurred_at) AS day, SUM(standard_qty) AS standard_qty_sum
+SELECT DATE_TRUNC('day', occurred_at) AS day, SUM(standard_qty) AS standard_qty_sum
 FROM orders
 GROUP BY DATE_TRUNC('day' occurred_at)
 ORDER BY DATE_TRUNC('day' occurred_at)
