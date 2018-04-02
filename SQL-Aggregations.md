@@ -342,4 +342,16 @@ GROUP BY 1
 ORDER BY 1
 ```
 
+Example
+```
+Find the sales in terms of total dollars for all orders in each year, 
+ordered from greatest to least. Do you notice any trends in the yearly sales totals?
+
+SELECT DATE_TRUNC('year', occurred_at) AS year, SUM(total_amt_usd) AS Total
+FROM orders
+GROUP BY 1
+ORDER BY 2 DESC;
+
+```
+
 
