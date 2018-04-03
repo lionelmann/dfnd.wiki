@@ -1,5 +1,5 @@
 ## Database Normalization
-When creating a database, it is important to think about how data will be stored. This is known as **normalization**. If you are in charge of setting up a new database, it is important to have a thorough understanding of database normalization.
+When creating a database, it is important to think about how data will be stored. This is known as **normalization**. 
 
 There are essentially three ideas that are aimed at database normalization:
 
@@ -11,12 +11,12 @@ There are essentially three ideas that are aimed at database normalization:
 JOINs are useful for allowing us to pull data from multiple tables. 
 
 ### Parts of a JOIN
-In order to write a **JOIN**, we need a **SELECT** and **FROM** clause just like any other query. You will notice, we have introduced two new parts to our regular queries: **JOIN** and **ON**. 
+In order to write a `JOIN`, we need a `SELECT` and `FROM` clause just like any other query. You will notice, we have introduced two new parts to our regular queries: `JOIN` and `ON`. 
 
-* **JOIN** introduces the second table from which you would like to pull data 
-* **ON** tells you _how_ you would like to merge the tables in the FROM and JOIN statements together.
+* `JOIN` introduces the second table from which you would like to pull data 
+* `ON` tells you _how_ you would like to merge the tables in the `FROM` and `JOIN` statements together.
 
-Joins are like a second FROM clause. It identifies the table where the data that we want to join lives. Finally, we need to specify the relationship between the two tables. This specifies a logical statement to combine the table in from the join table. These are referred to as **INNER JOINS**. Only returns rows that appear in both/multiple tables. To learn about rows that DO NOT appear in both tables we need to use **LEFT JOIN** and **RIGHT JOIN**
+JOINs are like a second `FROM` clause. It identifies the table where the data that we want to join lives. Finally, we need to specify the relationship between the two tables. This specifies a logical statement to combine the table in from the join table. These are referred to as `INNER JOINS`. To learn about rows that **DO NOT** appear in both tables we need to use `LEFT JOIN` and `RIGHT JOIN`.
 
 ```
 SELECT orders.*
@@ -25,7 +25,7 @@ JOIN accounts
 ON orders.account_id = accounts.id;
 ```
 
-## Let's break this down
+### Let's break this down
 
 We are able to pull data from two tables:
 
