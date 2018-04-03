@@ -1,7 +1,7 @@
 # SQL (Structured Query Language)
 
 ## Entity Relationship Diagrams
-An entity relationship diagram (ERD) is a common way to view data in a database. Below is the ERD for the database we will use from Parch & Posey. The data analyzed includes:
+An entity relationship diagram (**ERD**) is a common way to view data in a database. Below is the ERD for the database we will use from Parch & Posey. The data analyzed includes:
 
 * The names of the tables.
 * The columns in each table.
@@ -58,22 +58,24 @@ There are some major advantages to using traditional relational databases, which
 ## Type of SQL Statements
 The key to SQL is understanding **statements**. A few statements include:
 
-* CREATE TABLE is a statement that creates a new table in a database.
-* DROP TABLE is a statement that removes a table in a database.
-* SELECT allows you to read data and display it. This is called a query.
+* `CREATE TABLE` is a statement that creates a new table in a database.
+* `DROP TABLE` is a statement that removes a table in a database.
+* `SELECT` allows you to read data and display it. This is called a query.
 
 ## Every SQL Query
-Every query will have at least a **SELECT** and **FROM** statement. The **SELECT** statement is where you put the columns for which you would like to show the data. The **FROM** statement is where you put the tables from which you would like to pull data.
+Every query will have at least a `SELECT` and `FROM` statement. The `SELECT` statement is where you put the columns for which you would like to show the data. The `FROM` statement is where you put the tables from which you would like to pull data.
 
-You can **SELECT** everything from a table using `*` or **SELECT** specific tables using comma separated values such as:
+You can `SELECT` everything from a table using `*` or `SELECT` specific tables using comma separated values such as:
 
 ```
 SELECT id, account_id, occurred_at 
 FROM orders;
 ```
 
+***
+
 ### LIMIT Clause
-The **LIMIT** statement is useful when you want to see just the first few rows of a table. 
+The `LIMIT` statement is useful when you want to see just the first few rows of a table. 
 This can be much faster for loading than if we load the entire dataset.
 
 ```
@@ -90,58 +92,58 @@ FROM web_events
 LIMIT 15;
 ```
 
+***
+
 ### ORDER BY Clause
-The **ORDER BY** statement allows us to order our table by any row.
+The `ORDER BY` statement allows us to order our table by any row.
 
-The **ORDER BY** statement is always **after** the **SELECT** and **FROM** statements, but it is before the **LIMIT** statement. If we are using the **LIMIT** statement, _it will always appear last_.
+The `ORDER BY` statement is always **after** the `SELECT` and `FROM` statements, but it is before the `LIMIT` statement. If we are using the `LIMIT` statement, _it will always appear last_.
 
-Remember **DESC** can be added **after** the column in your ORDER BY statement to sort in descending order, as the default is to sort in ascending order.
+`DESC` can be added **after** the column in your `ORDER BY` statement to sort in descending order, as the default is to sort in ascending order.
 
-Example:
+### Example
+
+Write a query to return the 10 earliest orders in the orders table. Include the id, occurred_at, and total_amt_usd.
 
 ```
-Write a query to return the 10 earliest orders in the orders table. 
-Include the id, occurred_at, and total_amt_usd.
-
 SELECT id, occurred_at, total_amt_usd 
 FROM orders 
 ORDER BY occurred_at DESC 
 LIMIT 10;
 ```
 
-We can also **ORDER BY** more than one column at a time. The statement sorts according to columns listed from left first and to the right after that.
+We can also `ORDER BY` more than one column at a time. The statement sorts according to columns listed from left first and to the right after that.
 
-Example:
+### Example
+
+Write a query that returns the top 5 rows from orders, ordered according to newest to oldest, but with the largest total_amt_usd for each date listed first for each date. 
 
 ```
-Write a query that returns the top 5 rows from orders, 
-ordered according to newest to oldest, but with the largest total_amt_usd for 
-each date listed first for each date. 
-
 SELECT *
 FROM orders
 ORDER BY occurred_at DESC, total_amt_usd DESC
 LIMIT 5;
 ```
 
+***
+
 ### WHERE
-Using the **WHERE** statement, we can subset out tables based on conditions that must be met. The WHERE clause goes after **FROM** but before **ORDER BY** and **LIMIT**.
+Using the `WHERE` statement, we can subset out tables based on conditions that must be met. The `WHERE` clause goes after `FROM` but before `ORDER BY` and `LIMIT`.
 
-Common symbols used within WHERE statements include:
+Common symbols used within `WHERE` statements include:
 
-```
-* > (greater than)
+* `>` (greater than)
 
-* < (less than)
+* `<` (less than)
 
-* >= (greater than or equal to)
+* `>=` (greater than or equal to)
 
-* <= (less than or equal to)
+* `<=` (less than or equal to)
 
-* = (equal to)
+* `=` (equal to)
 
-* != (not equal to)
-```
+* `!=` (not equal to)
+
 
 ```
 SELECT *
