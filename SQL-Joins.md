@@ -32,16 +32,16 @@ We are able to pull data from two tables:
 1. orders
 2. accounts
 
-Above, we are only pulling data from the **orders** table since in the SELECT statement we **only reference columns from the orders table**.
+Above, we are only pulling data from the **orders** table since in the `SELECT` statement we **only reference columns from the orders table**.
 
-**The ON statement holds the two columns that get linked across the two tables**.
+The `ON` statement holds the two columns that get linked across the two tables.
 
-If we wanted to only pull individual elements from either the orders or accounts table, we can do this by using the **exact same information in the FROM and ON statements**. However, in your SELECT statement, you will need to know how to specify tables and columns in the SELECT statement:
+If we wanted to only pull individual elements from either the orders or accounts table, we can do this by using the **exact same information in the FROM and ON statements**. However, in your `SELECT` statement, you will need to know how to specify tables and columns in the `SELECT` statement:
 
 1. The table name is always before the period, i.e `tablename`.
 2. The column you want from that table is always after the period, i.e `tablename.column`.
 
-For example, if we want to pull only the** account name and the dates**, but none of the other columns, we can do this with the following query:
+For example, if we want to pull only the **account name and the dates**, but none of the other columns, we can do this with the following query:
 
 ```
 SELECT accounts.name, orders.occurred_at
@@ -72,7 +72,7 @@ ON orders.account_id = accounts.id;
 
 Joining tables allows you access to each of the tables in the SELECT statement through the table name, and the columns will always follow a `.` after the table name.
 
-Example:
+### Examples
 
 ```
 Pull all the data from the accounts table, and all the data from the orders table.
