@@ -74,19 +74,18 @@ Joining tables allows you access to each of the tables in the SELECT statement t
 
 ### Examples
 
-```
 Pull all the data from the accounts table, and all the data from the orders table.
 
+```
 SELECT orders.*, accounts.*
 FROM accounts
 JOIN orders
 ON accounts.id = orders.account_id;
 ```
 
-```
-Pull standard_qty, gloss_qty, and poster_qty from the orders table, 
-and the website and the primary_poc from the accounts table.
+Pull standard_qty, gloss_qty, and poster_qty from the orders table, and the website and the primary_poc from the accounts table.
 
+```
 SELECT orders.standard_qty, orders.gloss_qty, orders.poster_qty, accounts.website, accounts.primary_poc
 FROM accounts
 JOIN orders
@@ -104,34 +103,39 @@ JOIN orders
 ON accounts.id = orders.account_id
 ```
 
-**JOIN** holds a table, and **ON** is a link for our PK to equal the FK.
+`JOIN` holds a table, and `ON` is a link for our **PK** to equal the **FK**.
 
-To pull specific columns, the SELECT statement will need to specify the table that you are wishing to pull the column from, as well as the column name. We could pull only three columns in the above by changing the select statement to the below, but maintaining the rest of the JOIN information:
+To pull specific columns, the `SELECT` statement will need to specify the table that you are wishing to pull the column from, as well as the column name. We could pull only three columns in the above by changing the select statement to the below, but maintain the rest of the `JOIN` information:
 
 ```
 SELECT web_events.channel, accounts.name, orders.total
 ```
 
-Provide a table for all web_events associated with account name of Walmart. There should be three columns. Be sure to include the primary_poc, time of the event, and the channel for each event. Additionally, you might choose to add a fourth column to assure only Walmart events were chosen. 
+Provide a table for all **web_events** associated with account name of `Walmart`. There should be three columns. Be sure to include the **primary_poc**, **time** of the event, and the **channel** for each event. Additionally, you might choose to add a fourth column to assure only Walmart events were chosen. 
 
-With Alias
+**With Alias**
+```
 SELECT a.primary_poc, w.occurred_at, w.channel, a.name
 FROM web_events w
 JOIN accounts a
 ON w.account_id = a.id
 WHERE a.name = 'Walmart';
+```
 
-Without Alias
+**Without Alias**
+```
 SELECT accounts.primary_poc, web_events.occurred_at, web_events.channel, accounts.name
 FROM web_events
 JOIN accounts
 ON accounts.id = web_events.account_id
 WHERE accounts.name = 'Walmart'
+```
 
-
-Provide a table that provides the region for each sales_rep along with their associated accounts. Your final table should include three columns: the region name, the sales rep name, and the account name. Sort the accounts alphabetically (A-Z) according to account name. 
+Provide a table that provides the region for each sales_rep along with their associated accounts. Your final table should include three columns: the region name, the sales rep name, and the account name. Sort the accounts alphabetically (A-Z) by account name. 
 
 NOTE: columns need unique names hence `r.name region, s.name rep, a.name account`
+
+```
 SELECT r.name region, s.name rep, a.name account
 FROM sales_reps s
 JOIN region r
@@ -139,13 +143,12 @@ ON s.region_id = r.id
 JOIN accounts a
 ON a.sales_rep_id = s.id
 ORDER BY a.name;
+```
 
-Provide the name for each region for every order, 
-as well as the account name and the unit price they paid (total_amt_usd/total) for the order. 
-Your final table should have 3 columns: region name, account name, and unit price. 
-A few accounts have 0 for total, so I divided by (total + 0.01) to assure not dividing by zero.
-SELECT r.name region, a.name account, 
-       o.total_amt_usd/(o.total + 0.01) unit_price
+Provide the name for each region for every order, as well as the account name and the unit price they paid (total_amt_usd/total) for the order. Your final table should have 3 columns: region name, account name, and unit price. A few accounts have 0 for total, so I divided by (total + 0.01) to assure not dividing by zero.
+
+```
+SELECT r.name region, a.name account, o.total_amt_usd/(o.total + 0.01) unit_price
 FROM region r
 JOIN sales_reps s
 ON s.region_id = r.id
@@ -153,15 +156,16 @@ JOIN accounts a
 ON a.sales_rep_id = s.id
 JOIN orders o
 ON o.account_id = a.id;
+```
 
 ## LEFT JOINS and RIGHT JOINS
-If we want to include data that is not included in both tables, but only one of the tables that we are using in our JOIN statement, there are 3 types of JOINS we might use:
+If we want to include data that is not included in both tables, but only one of the tables that we are using in our `JOIN` statement, there are 3 types of JOINS we might use:
 
-1. LEFT JOIN (This is usually used most often)
-2. RIGHT JOIN
-3. FULL OUTER JOIN
+1. `LEFT JOIN` (This is usually used most often)
+2. `RIGHT JOIN`
+3. `FULL OUTER JOIN`
 
-When we right our JOIN statements, the table listed in the FROM clause is the left table, while the table in the JOIN in considered the right table.
+When we write our `JOIN` statements, the table listed in the `FROM` clause is the left table, while the table in the JOIN in considered the right table.
 
 ```
 SELECT
