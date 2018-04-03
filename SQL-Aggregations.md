@@ -375,3 +375,48 @@ ORDER BY 2 DESC;
 
 _December still has the most sales, but interestingly, November has the second most sales (but not the most dollar sales. To make a fair comparison from one month to another 2017 and 2013 data were removed._
 
+***
+
+## CASE
+In order to use `CASE` we need to make a **derived** column which takes data from existing columns and modifies. them.  We can also do this using arithmetic. The `CASE` statement is SQL way of handling "IF" "THEN" logic.
+
+* The `CASE` statement always goes in the `SELECT` clause.
+
+* `CASE` must include the following components: `WHEN`, `THEN`, and `END`. `ELSE` is an optional component to catch cases that didn’t meet any of the other previous `CASE` conditions.
+
+* You can make any conditional statement using any conditional operator (like `WHERE`) between `WHEN` and `THEN`. This includes stringing together multiple conditional statements using `AND` and `OR`.
+
+* You can include multiple `WHEN` statements, as well as an `ELSE` statement again, to deal with any unaddressed conditions.
+
+### Example 
+
+```
+SELECT account_id, occurred_at, total,
+   CASE WHEN total > 500 THEN 'Over 500'
+        WHEN total > 300 AND total <= 500 THEN '301 - 500'
+        WHEN total > 100 AND total <= 300 THEN '101 - 300'
+        ELSE '100 and under' END AS total_group
+FROM orders
+```
+
+Create a column that divides the **standard_amt_usd** by the **standard_qty** to find the unit price for standard paper for each order. Limit the results to the first 10 orders, and include the id and account_id fields.
+
+_NOTE - you will be thrown an error with the correct solution to this question. This is for a division by zero_
+
+Let's see how we can use the `CASE` statement to get around this error.
+
+```
+SELECT id, account_id, standard_amt_usd/standard_qty AS unit_price
+FROM orders
+LIMIT 10;
+```
+
+Now, let's use a `CASE` statement. This way any time the standard_qty is zero, we will return 0, and otherwise, we will return the unit_price.
+
+```
+SELECT account_id, 
+   CASE WHEN standard_qty = 0 OR standard_qty IS NULL THEN 0
+        ELSE standard_amt_usd/standard_qty END AS unit_price
+FROM orders
+LIMIT 10;
+```
