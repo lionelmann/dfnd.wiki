@@ -153,44 +153,47 @@ ORDER BY occurred_at
 LIMIT 5
 ```
 
-Example:
+### Example
+
+Pull the first 5 rows and all columns from the orders table that have a dollar amount of gloss_amt_usd greater than or equal to 1000.
 
 ```
-Pull the first 5 rows and all columns from the orders table that 
-have a dollar amount of gloss_amt_usd greater than or equal to 1000.
-
 SELECT *
 FROM orders
 WHERE gloss_amt_usd >= 1000
 LIMIT 5
 ```
 
-The WHERE statement can also be used with non-numerical data. We can use the `=` and `!=` operators here. You also need to be sure to use single quotes (just be careful if you have quotes in the original text) with the text data.
+The `WHERE` statement can also be used with non-numerical data. We can use the `=` and `!=` operators here. You also need to be sure to use single quotes (just be careful if you have quotes in the original text) with the text data.
 
-Commonly when we are using WHERE with non-numeric data fields, we use the **LIKE**, **NOT**, or **IN** operators. 
+Commonly when we are using `WHERE` with non-numeric data fields, we use the `LIKE`, `NOT`, or `IN` operators. 
 
-Example:
+### Example
+
+Filter the accounts table to include the company name, website, and the primary point of contact (primary_poc) for Exxon Mobil in the accounts table.
 
 ```
-Filter the accounts table to include the company name, website, and the 
-primary point of contact (primary_poc) for Exxon Mobil in the accounts table.
-
 SELECT name, website, primary_poc
 FROM accounts
 WHERE name = 'Exxon Mobil'
 ```
+
+***
 
 ## Derived Columns
 Creating a new column that is a combination of existing columns is known as a **derived column**.
 
 Common operators include:
 
-```
-1. * (Multiplication)
-2. + (Addition)
-3. - (Subtraction)
-4. / (Division)
-```
+
+1. `*` (Multiplication)
+
+2. `+` (Addition)
+
+3. `-` (Subtraction)
+
+4. `/` (Division)
+
 
 ### Order of Operations
 The same order of operations applies when using arithmetic operators in SQL.
@@ -202,32 +205,30 @@ Standard_qty / standard_qty + gloss_qty + poster_qty
 standard_qty / (standard_qty + gloss_qty + poster_qty)
 ```
 
-Example:
+### Example
+
+Create a column that divides the standard_amt_usd by the standard_qty to find the unit price for standard paper for each order. Limit the results to the first 10 orders, and include the id and account_id fields. 
 
 ```
-Create a column that divides the standard_amt_usd by the standard_qty to 
-find the unit price for standard paper for each order. 
-Limit the results to the first 10 orders, and include the id and account_id fields. 
-
 SELECT id, account_id, standard_amt_usd/standard_qty AS unit_price
 FROM orders
 LIMIT 10;
 ```
 
-```
-Write a query that finds the percentage of revenue that 
-comes from poster paper for each order. 
-You will need to use only the columns that end with _usd.
+Write a query that finds the percentage of revenue that comes from poster paper for each order. You will need to use only the columns that end with _usd.
 
+```
 SELECT id, account_id, poster_amt_usd/(standard_amt_usd + gloss_amt_usd + poster_amt_usd) 
 AS post_per
 FROM orders;
 ```
 
+***
+
 ## Logical Operators
 
 ### LIKE
-This allows you to perform operations similar to using WHERE and =, _but for cases when you might not know exactly what you are looking for_.
+This allows you to perform operations similar to using `WHERE` and `=`, _but for cases when you might not know exactly what you are looking for_.
 
 The `LIKE` operator is extremely useful for working with text. You will use LIKE within a WHERE clause. The LIKE operator is frequently used with `%`. The `%` tells us that we might want any number of characters leading up to a particular set of characters or following a certain set of characters. Remember you will need to use single quotes for the text you pass to the LIKE operator, because of this lower and uppercase letters are not the same within the string. Searching for 'T' is not the same as searching for 't'.
 
