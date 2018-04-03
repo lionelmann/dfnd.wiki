@@ -314,11 +314,12 @@ WHERE name NOT LIKE 'C%'
 ## AND & BETWEEN
 These allow you to combine operations where all combined conditions must be **true**.
 
-The **AND** operator is used within a WHERE statement to consider more than one logical clause at a time. Each time you link a new statement with an AND, you will need to specify the column you are interested in looking at. You may link as many statements as you would like to consider at the same time. This operator works with all of the operations we have seen so far including arithmetic operators (+, *, -, /). LIKE, IN, and NOT logic can also be linked together using the AND operator.
+The `AND` operator is used within a `WHERE` statement to consider more than one logical clause at a time. Each time you link a new statement with an `AND`, you will need to specify the column you are interested in looking at. You may link as many statements as you would like to consider at the same time. This operator works with all of the operations we have seen so far including arithmetic operators (+, *, -, /). LIKE, IN, and NOT logic can also be linked together using the AND operator.
 
-Sometimes we can make a cleaner statement using **BETWEEN** than we using **AND**. Particularly this is true when we are using the same column for different parts of our AND statement. 
+Sometimes we can make a cleaner statement using `BETWEEN` than we using `AND`. Particularly this is true when we are using the same column for different parts of our `AND` statement. 
 
-Instead of writing :
+Instead of writing:
+
 ```
 WHERE column >= 6 AND column <= 10
 ```
@@ -329,32 +330,27 @@ we can instead write, equivalently:
 WHERE column BETWEEN 6 AND 10
 ```
 
-Example:
+### Examples
+
+Write a query that returns all the orders where the standard_qty is over 1000, the poster_qty is 0, and the gloss_qty is 0.
 
 ```
-Write a query that returns all the orders where the 
-standard_qty is over 1000, the poster_qty is 0, and the gloss_qty is 0.
-
 SELECT *
 FROM orders
 WHERE standard_qty > 1000 AND poster_qty = 0 AND gloss_qty = 0
 ````
 
-```
-Using the accounts table find all the companies whose names 
-do not start with 'C' and end with 's'.
+Using the accounts table find all the companies whose names do not start with 'C' and end with 's'.
 
+```
 SELECT *
 FROM accounts
 WHERE name NOT LIKE 'C%' AND name LIKE '%s'
 ```
 
-```
-Use the web_events table to find all information regarding 
-individuals who were contacted via organic or adwords 
-and started their account at any point in 2016 sorted 
-from newest to oldest.
+Use the web_events table to find all information regarding individuals who were contacted via organic or adwords and started their account at any point in 2016 sorted from newest to oldest.
 
+```
 SELECT *
 FROM web_events
 WHERE channel IN ('organic', 'adwords') 
@@ -363,38 +359,35 @@ WHERE channel IN ('organic', 'adwords')
 ORDER BY occurred_at DESC
 ```
 
-### OR
+## OR
 This allows you to combine operations where at least one of the combined conditions must be true.
 
-Similar to the AND operator, the OR operator can combine multiple statements. Each time you link a new statement with an OR, you will need to specify the column you are interested in looking at. You may link as many statements as you would like to consider at the same time. This operator works with all of the operations we have seen so far including arithmetic operators (+, *, -, /), LIKE, IN, NOT, AND, and BETWEEN logic can all be linked together using the OR operator.
+Similar to the `AND` operator, the `OR` operator can combine multiple statements. Each time you link a new statement with an OR, you will need to specify the column you are interested in looking at. You may link as many statements as you would like to consider at the same time. This operator works with all of the operations we have seen so far including arithmetic operators (+, *, -, /), LIKE, IN, NOT, AND, and BETWEEN logic can all be linked together using the `OR` operator.
 
 When combining multiple of these operations, we frequently might need to use parentheses to assure that logic we want to perform is being executed correctly. 
 
-Example:
+### Examples
+
+Find list of orders ids where either gloss_qty or poster_qty is greater than 4000. Only include the id field in the resulting table.
 
 ```
-Find list of orders ids where either gloss_qty or poster_qty is 
-greater than 4000. Only include the id field in the resulting table.
-
 SELECT id
 FROM orders
 WHERE gloss_qty > 4000 OR poster_qty > 4000
 ```
 
-```
-Write a query that returns a list of orders where the standard_qty 
-is zero and either the gloss_qty or poster_qty is over 1000.
+Write a query that returns a list of orders where the standard_qty is zero and either the gloss_qty or poster_qty is over 1000.
 
+```
 SELECT *
 FROM orders
 WHERE standard_qty = 0 AND (gloss_qty > 1000 OR poster_qty > 1000)
 ```
 
-```
-Find all the company names that start with a 'C' or 'W', 
-and the primary contact contains 'ana' or 'Ana', 
-but it doesn't contain 'eana'.
 
+Find all the company names that start with a 'C' or 'W', and the primary contact contains 'ana' or 'Ana', but it doesn't contain 'eana'.
+
+```
 SELECT *
 FROM accounts
 WHERE (name LIKE 'C%' OR name LIKE 'W%') 
