@@ -420,3 +420,16 @@ SELECT account_id,
 FROM orders
 LIMIT 10;
 ```
+
+## CASE and Aggregations
+For example, grouping orders and then counting orders up in each group is useful. 
+
+### Example
+
+```
+SELECT CASE WHEN total > 500 THEN 'Over 500'
+            ELSE '500 or under' END AS total_group,
+       COUNT(*) AS order_count
+FROM orders
+GROUP BY 1
+```
