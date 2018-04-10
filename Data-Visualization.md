@@ -25,4 +25,9 @@ For **categorical data**, if we are looking at just one variable (column), we ha
 2. Pie Chart
 3. Pareto Chart
 
-_NOTE: avoid 3 dimensional plots/charts as they can be misleading_
+_NOTE: avoid 3-dimensional plots/charts as they can be misleading_
+
+***
+
+## Scatter Plots
+If you are comparing two **quantitative variables to one another**, such as** price and sales** or **heights and weights**, the most common plot for such an analysis is a **scatter plot**.
