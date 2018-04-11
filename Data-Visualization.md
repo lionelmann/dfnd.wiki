@@ -56,3 +56,26 @@ It can be calculated in Excel using **CORREL(col1, col2)**, where col1 and col2 
 
 ## Line Plots
 Line plots are a common plot for **viewing data over time**. These plots allow us to quickly identify overall trends, seasonal occurrences, peaks, and valleys in the data. You will commonly see these used in looking at stock prices over time, but really tracking anything over time can be easily viewed using these plots.
+
+
+***
+
+## What is the Question?
+The key to building great data visualizations is in aiming them at answering the questions you want answered. Here is an example of multiple charts asking different questions based on the same data. 
+
+### Example
+Consider you run a blog and you want to understand traffic on the blog. For simplicity, let's use 12 months worth of traffic. 
+
+1. If we wanted to know the month that had the most traffic, the best plot would be a bar chart, as this would put the months in order from highest to lowest traffic. Each bar is the amount of traffic for a particular month.
+
+Chart here
+
+2. If we wanted to know if traffic was increasing over _time_. The best chart would be a line chart.
+
+Chart here
+
+3. What if we had multiple years worth of data and we wanted do know the distribution of what the number of visitors looked like. How frequently were there more than 2000 visitors in a month? What was the most common number of visitors? The bar or line chart is not the best for this. And neither of these questions involve the time component, but rather specifically looking at the **count**. A histogram will help answer these questions.
+
+Chart here
+
+Using the data, we just found 3 ways to present the data. The right way to visualize the data is what helps you answer your question.
