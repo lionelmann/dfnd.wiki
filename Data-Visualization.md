@@ -79,3 +79,14 @@ Chart here
 Chart here
 
 Using the data, we just found 3 ways to present the data. The right way to visualize the data is what helps you answer your question.
+
+
+***
+
+## What About Data with Two Variables?
+When we introduce categorical data into our quantitative visualization many more options become available. For example, if wanted to compare two categorical variables to one another we would probably use a side by side bar chart. 
+
+If we had more than two variables, for example, sales over time for 3 products. We might start with a line chart since we are dealing with time but then have 3 lines for each product on top of each other. 
+
+
+Charts here
