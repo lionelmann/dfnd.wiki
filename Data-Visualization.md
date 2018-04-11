@@ -51,3 +51,8 @@ This needs to be taken with a grain of salt and is highly dependent on the area 
 Strong                   Moderate                  Weak
 0.7 <= |r| <= 1.00       0.3 <= |r| < 0.70         0.0 <= |r| < 0.3
 ```
+
+It can be calculated in Excel using **CORREL(col1, col2)**, where col1 and col2 are the two columns you are looking to compare to one another.
+
+## Line Plots
+Line plots are a common plot for **viewing data over time**. These plots allow us to quickly identify overall trends, seasonal occurrences, peaks, and valleys in the data. You will commonly see these used in looking at stock prices over time, but really tracking anything over time can be easily viewed using these plots.
