@@ -15,6 +15,8 @@ For **quantitative data**, if we are just looking at one column worth of data, w
 3. Stem and Leaf Plot
 4. Box and Whisker Plot
 
+![](https://github.com/lionelmann/dfnd/blob/master/images/chart-univariate-1.png)
+
 ### Univariate Categorical Data
 
 The most common plot for categorical data is a **bar chart**. The bar chart is like a histogram, but the bins are determined based on a set category, and not based on a range that the chart creator can change.
@@ -24,6 +26,8 @@ For **categorical data**, if we are looking at just one variable (column), we ha
 1. Bar Chart (most cases)
 2. Pie Chart
 3. Pareto Chart
+
+![](https://github.com/lionelmann/dfnd/blob/master/images/chart-univariate-2.png)
 
 _NOTE: avoid 3-dimensional plots/charts as they can be misleading_
 
@@ -37,6 +41,8 @@ These plots can be used to visualize both the strength and direction of the rela
 An example of a **strong positive relationship** is when one variable **increases** the other variable also **increases**.
 
 An example of a **strong negative relationship** is when one variable **increases** the other variable **decreases**.
+
+![](https://github.com/lionelmann/dfnd/blob/master/images/chart-scatter-plots.png)
 
 In a scatter plot, as the points spread out from one another, this weakens the relationship. The strength is not in the direction but in the closeness of the points in the chart. Generally, we consider strength as **either weak, moderate or strong**. And direction as simply **positive** or **negative**. A numerical number to capture these two aspects is called the **correlation coefficient**. The **correlation coefficient** is often denoted by **r**, and is used to tell us the strength and direction of a linear relationship.
 
