@@ -31,6 +31,8 @@ The five steps of the data analysis process:
 4. **Analyze** - Here we might use either exploratory or explanatory visuals.
 5. **Share** - Here is where explanatory visuals live.
 
+![](https://github.com/lionelmann/dfnd/blob/master/images/chart-design-1.png
+
 Experts and researchers have determined the visual patterns that allow humans to best identify certain patterns. In general, humans are able to **best** understand data encoded with positional changes (as we see with scatterplots) and length changes (as we see with bar charts).
 
 Alternatively, humans **struggle** with understanding data encoded with color hue changes (as is commonly used as an additional variable encoding in scatter plots) and area changes (as we see in pie charts).
@@ -55,6 +57,8 @@ Three tips for using color effectively.
 2. When using colour, use less intense colours - not all the colours of the rainbow, which is the default in many software applications.
 
 3. Colour for communication. Use colour to highlight your message and separate groups of interest. Don't add colour just to have color in your visualization.
+
+![](https://github.com/lionelmann/dfnd/blob/master/images/chart-design-2.png
 
 To be sensitive to those with colorblindness, you should use color pallets that do not move from red to green without using another element to distinguish this change like shape, position, or lightness. Both of these colors appear in a yellow tint to individuals with the most common types of colorblindness. Instead, use colors on a **blue to orange pallet**.
 
