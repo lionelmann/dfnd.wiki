@@ -64,4 +64,11 @@ Only use these additional encodings when absolutely necessary. Often these addit
 ### Encodings
 In general, **color and shape are best for categorical variables**, while the **size of marker can assist in adding additional quantitative data**.
 
+## Telling stories
 
+Telling stories with data follows these steps:
+
+1. Start with a Question
+2. Repetition is a Good Thing
+3. Highlight the Answer
+4. Call Your Audience To Action
