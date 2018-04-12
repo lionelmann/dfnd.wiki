@@ -68,18 +68,17 @@ Consider you run a blog and you want to understand traffic on the blog. For simp
 
 1. If we wanted to know the month that had the most traffic, the best plot would be a bar chart, as this would put the months in order from highest to lowest traffic. Each bar is the amount of traffic for a particular month.
 
-Chart here
+![](https://github.com/lionelmann/dfnd/blob/master/images/chart-example-1.png)
 
 2. If we wanted to know if traffic was increasing over _time_. The best chart would be a line chart.
 
-Chart here
+![](https://github.com/lionelmann/dfnd/blob/master/images/chart-example-2.png)
 
 3. What if we had multiple years worth of data and we wanted do know the distribution of what the number of visitors looked like. How frequently were there more than 2000 visitors in a month? What was the most common number of visitors? The bar or line chart is not the best for this. And neither of these questions involve the time component, but rather specifically looking at the **count**. A histogram will help answer these questions.
 
-Chart here
+![](https://github.com/lionelmann/dfnd/blob/master/images/chart-example-3.png)
 
 Using the data, we just found 3 ways to present the data. The right way to visualize the data is what helps you answer your question.
-
 
 ***
 
@@ -89,4 +88,5 @@ When we introduce categorical data into our quantitative visualization many more
 If we had more than two variables, for example, sales over time for 3 products. We might start with a line chart since we are dealing with time but then have 3 lines for each product on top of each other. 
 
 
-Charts here
+![](https://github.com/lionelmann/dfnd/blob/master/images/chart-multvariables-1.png)
+![](https://github.com/lionelmann/dfnd/blob/master/images/chart-multvariables-2.png)
